@@ -2,6 +2,8 @@
 
 Görevlerin eklenip düzenlendiği, silindiği ve sürükleyerek sıralandığı React uygulaması.
 
+**Canlı demo:** [kenancafer.github.io/todo-drag-and-drop](https://kenancafer.github.io/todo-drag-and-drop/)
+
 ## Özellikler
 
 - Görev ekleme, düzenleme ve silme
@@ -16,8 +18,8 @@ React 18, TypeScript, react-beautiful-dnd, Material UI, styled-components, Vite
 ## Kurulum
 
 ```bash
-git clone https://github.com/kenancafer/todo-w-beatiful-dnd.git
-cd todo-w-beatiful-dnd
+git clone https://github.com/kenancafer/todo-drag-and-drop.git
+cd todo-drag-and-drop
 npm install
 npm run dev
 ```
