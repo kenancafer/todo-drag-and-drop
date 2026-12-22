@@ -1,30 +1,27 @@
-# React + TypeScript + Vite
+# Sürükle Bırak Görev Listesi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Görevlerin eklenip düzenlendiği, silindiği ve sürükleyerek sıralandığı React uygulaması.
 
-Currently, two official plugins are available:
+## Özellikler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Görev ekleme, düzenleme ve silme
+- Sürükle bırak ile sıralama
 
-## Expanding the ESLint configuration
+Görevler yalnızca açık sayfada tutulur, sayfa yenilenince başlangıç listesine döner.
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Teknolojiler
 
-- Configure the top-level `parserOptions` property like this:
+React 18, TypeScript, react-beautiful-dnd, Material UI, styled-components, Vite
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+## Kurulum
+
+```bash
+git clone https://github.com/kenancafer/todo-w-beatiful-dnd.git
+cd todo-w-beatiful-dnd
+npm install
+npm run dev
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+## İletişim
+
+Kenan Cafer · [kenancafer.com](https://kenancafer.com)
